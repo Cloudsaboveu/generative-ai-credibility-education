@@ -1,0 +1,23 @@
+theme,term,posts
+Accuracy,accurate,19
+Accuracy,inaccurate,0
+Accuracy,reliable,19
+Accuracy,unreliable,2
+Accuracy,incorrect,8
+Accuracy,errors,15
+Hallucination,hallucination,2
+Hallucination,fabricated,4
+Hallucination,invented,0
+Hallucination,made-up,4
+Verification,verify,10
+Verification,fact-check,4
+Verification,double-check,4
+Verification,cross-check,1
+Sources,sources,36
+Sources,references,21
+Sources,citations,17
+Sources,evidence,27
+Integrity,plagiarism,20
+Integrity,originality,8
+Integrity,authorship,0
+Integrity,academic integrity,16

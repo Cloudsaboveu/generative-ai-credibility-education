@@ -1,0 +1,48 @@
+theme,literature,doi,term,educators_posts,educators_pct,students_posts,students_pct,total_posts,screening_status,mean_tfidf
+accuracy,Lee and See (2004); Glikson and Woolley (2020),10.1518/hfes.46.1.50_30392; 10.5465/annals.2018.0057,accuracy,7,1.4644351464435146,9,1.8072289156626506,16,observed; contextual validation pending,0.0009092470342317966
+accuracy,Lee and See (2004); Glikson and Woolley (2020),10.1518/hfes.46.1.50_30392; 10.5465/annals.2018.0057,accurate,8,1.6736401673640167,11,2.208835341365462,19,observed; contextual validation pending,0.0012851946546404633
+accuracy,Lee and See (2004); Glikson and Woolley (2020),10.1518/hfes.46.1.50_30392; 10.5465/annals.2018.0057,inaccurate,0,0.0,0,0.0,0,not observed; retain as theoretical candidate,
+accuracy,Lee and See (2004); Glikson and Woolley (2020),10.1518/hfes.46.1.50_30392; 10.5465/annals.2018.0057,reliable,8,1.6736401673640167,11,2.208835341365462,19,observed; contextual validation pending,0.0012800906470828261
+accuracy,Lee and See (2004); Glikson and Woolley (2020),10.1518/hfes.46.1.50_30392; 10.5465/annals.2018.0057,unreliable,1,0.20920502092050208,1,0.20080321285140562,2,observed; contextual validation pending,
+accuracy,Lee and See (2004); Glikson and Woolley (2020),10.1518/hfes.46.1.50_30392; 10.5465/annals.2018.0057,factual,1,0.20920502092050208,0,0.0,1,observed; contextual validation pending,
+accuracy,Lee and See (2004); Glikson and Woolley (2020),10.1518/hfes.46.1.50_30392; 10.5465/annals.2018.0057,incorrect,7,1.4644351464435146,1,0.20080321285140562,8,observed; contextual validation pending,0.0004579729078836637
+accuracy,Lee and See (2004); Glikson and Woolley (2020),10.1518/hfes.46.1.50_30392; 10.5465/annals.2018.0057,errors,8,1.6736401673640167,7,1.4056224899598393,15,observed; contextual validation pending,0.0010093637222272182
+hallucination,Ji et al. (2023); Walters and Wilder (2023),10.1145/3571730; 10.1038/s41598-023-41032-5,hallucination,1,0.20920502092050208,1,0.20080321285140562,2,observed; contextual validation pending,
+hallucination,Ji et al. (2023); Walters and Wilder (2023),10.1145/3571730; 10.1038/s41598-023-41032-5,hallucinations,3,0.6276150627615062,6,1.2048192771084338,9,observed; contextual validation pending,0.0009416928468286929
+hallucination,Ji et al. (2023); Walters and Wilder (2023),10.1145/3571730; 10.1038/s41598-023-41032-5,hallucinate,1,0.20920502092050208,1,0.20080321285140562,2,observed; contextual validation pending,
+hallucination,Ji et al. (2023); Walters and Wilder (2023),10.1145/3571730; 10.1038/s41598-023-41032-5,fabricated,3,0.6276150627615062,1,0.20080321285140562,4,observed; contextual validation pending,0.0003848297703594736
+hallucination,Ji et al. (2023); Walters and Wilder (2023),10.1145/3571730; 10.1038/s41598-023-41032-5,invented information,0,0.0,0,0.0,0,not observed; retain as theoretical candidate,
+hallucination,Ji et al. (2023); Walters and Wilder (2023),10.1145/3571730; 10.1038/s41598-023-41032-5,made up,2,0.41841004184100417,2,0.40160642570281124,4,observed; contextual validation pending,0.0003942010058045752
+hallucination,Ji et al. (2023); Walters and Wilder (2023),10.1145/3571730; 10.1038/s41598-023-41032-5,fake citations,0,0.0,1,0.20080321285140562,1,observed; contextual validation pending,
+verification,Kasneci et al. (2023),10.1016/j.lindif.2023.102274,verify,2,0.41841004184100417,8,1.606425702811245,10,observed; contextual validation pending,0.0007296957807588748
+verification,Kasneci et al. (2023),10.1016/j.lindif.2023.102274,verification,0,0.0,2,0.40160642570281124,2,observed; contextual validation pending,
+verification,Kasneci et al. (2023),10.1016/j.lindif.2023.102274,fact check,1,0.20920502092050208,3,0.6024096385542169,4,observed; contextual validation pending,0.00033218354687981834
+verification,Kasneci et al. (2023),10.1016/j.lindif.2023.102274,cross check,0,0.0,1,0.20080321285140562,1,observed; contextual validation pending,
+verification,Kasneci et al. (2023),10.1016/j.lindif.2023.102274,double check,3,0.6276150627615062,1,0.20080321285140562,4,observed; contextual validation pending,0.0004042274713960286
+verification,Kasneci et al. (2023),10.1016/j.lindif.2023.102274,human oversight,0,0.0,0,0.0,0,not observed; retain as theoretical candidate,
+sources,Hovland and Weiss (1951); Walters and Wilder (2023),10.1086/266350; 10.1038/s41598-023-41032-5,source reliability,0,0.0,0,0.0,0,not observed; retain as theoretical candidate,
+sources,Hovland and Weiss (1951); Walters and Wilder (2023),10.1086/266350; 10.1038/s41598-023-41032-5,references,9,1.8828451882845187,12,2.4096385542168677,21,observed; contextual validation pending,0.0017227503213495402
+sources,Hovland and Weiss (1951); Walters and Wilder (2023),10.1086/266350; 10.1038/s41598-023-41032-5,citations,8,1.6736401673640167,9,1.8072289156626506,17,observed; contextual validation pending,0.0014212153625639088
+sources,Hovland and Weiss (1951); Walters and Wilder (2023),10.1086/266350; 10.1038/s41598-023-41032-5,supporting evidence,1,0.20920502092050208,0,0.0,1,observed; contextual validation pending,
+sources,Hovland and Weiss (1951); Walters and Wilder (2023),10.1086/266350; 10.1038/s41598-023-41032-5,credible sources,0,0.0,1,0.20080321285140562,1,observed; contextual validation pending,
+authenticity,Johnston et al. (2024),10.1007/s40979-024-00149-4,originality,3,0.6276150627615062,5,1.0040160642570282,8,observed; contextual validation pending,0.0006777138264134245
+authenticity,Johnston et al. (2024),10.1007/s40979-024-00149-4,authorship,0,0.0,0,0.0,0,not observed; retain as theoretical candidate,
+authenticity,Johnston et al. (2024),10.1007/s40979-024-00149-4,plagiarism,13,2.719665271966527,7,1.4056224899598393,20,observed; contextual validation pending,0.0015398111562931732
+authenticity,Johnston et al. (2024),10.1007/s40979-024-00149-4,academic integrity,11,2.301255230125523,5,1.0040160642570282,16,observed; contextual validation pending,0.0011308597150926194
+authenticity,Johnston et al. (2024),10.1007/s40979-024-00149-4,authentic work,0,0.0,1,0.20080321285140562,1,observed; contextual validation pending,
+bias,Kasneci et al. (2023),10.1016/j.lindif.2023.102274,bias,3,0.6276150627615062,8,1.606425702811245,11,observed; contextual validation pending,0.000751574320479131
+bias,Kasneci et al. (2023),10.1016/j.lindif.2023.102274,biased,2,0.41841004184100417,1,0.20080321285140562,3,observed; contextual validation pending,0.00021245110256987924
+bias,Kasneci et al. (2023),10.1016/j.lindif.2023.102274,misinformation,2,0.41841004184100417,0,0.0,2,observed; contextual validation pending,
+bias,Kasneci et al. (2023),10.1016/j.lindif.2023.102274,misleading information,0,0.0,0,0.0,0,not observed; retain as theoretical candidate,
+bias,Kasneci et al. (2023),10.1016/j.lindif.2023.102274,stereotypes,0,0.0,0,0.0,0,not observed; retain as theoretical candidate,
+transparency,Glikson and Woolley (2020),10.5465/annals.2018.0057,transparency,3,0.6276150627615062,3,0.6024096385542169,6,observed; contextual validation pending,0.0004174966383886509
+transparency,Glikson and Woolley (2020),10.5465/annals.2018.0057,explainability,0,0.0,0,0.0,0,not observed; retain as theoretical candidate,
+transparency,Glikson and Woolley (2020),10.5465/annals.2018.0057,black box,0,0.0,0,0.0,0,not observed; retain as theoretical candidate,
+transparency,Glikson and Woolley (2020),10.5465/annals.2018.0057,how it works,6,1.2552301255230125,5,1.0040160642570282,11,observed; contextual validation pending,0.0006247965656404253
+reliance,Lee and See (2004); Hoff and Bashir (2015),10.1518/hfes.46.1.50_30392; 10.1177/0018720814547570,trust,10,2.092050209205021,10,2.0080321285140563,20,observed; contextual validation pending,0.001438307652317557
+reliance,Lee and See (2004); Hoff and Bashir (2015),10.1518/hfes.46.1.50_30392; 10.1177/0018720814547570,distrust,0,0.0,0,0.0,0,not observed; retain as theoretical candidate,
+reliance,Lee and See (2004); Hoff and Bashir (2015),10.1518/hfes.46.1.50_30392; 10.1177/0018720814547570,confidence,7,1.4644351464435146,4,0.8032128514056225,11,observed; contextual validation pending,0.0007151599006733282
+reliance,Lee and See (2004); Hoff and Bashir (2015),10.1518/hfes.46.1.50_30392; 10.1177/0018720814547570,scepticism,0,0.0,0,0.0,0,not observed; retain as theoretical candidate,
+reliance,Lee and See (2004); Hoff and Bashir (2015),10.1518/hfes.46.1.50_30392; 10.1177/0018720814547570,skepticism,0,0.0,0,0.0,0,not observed; retain as theoretical candidate,
+reliance,Lee and See (2004); Hoff and Bashir (2015),10.1518/hfes.46.1.50_30392; 10.1177/0018720814547570,overreliance,1,0.20920502092050208,1,0.20080321285140562,2,observed; contextual validation pending,
+reliance,Lee and See (2004); Hoff and Bashir (2015),10.1518/hfes.46.1.50_30392; 10.1177/0018720814547570,depend on,1,0.20920502092050208,1,0.20080321285140562,2,observed; contextual validation pending,

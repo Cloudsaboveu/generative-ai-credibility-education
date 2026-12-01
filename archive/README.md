@@ -1,0 +1,1 @@
+Earlier exploratory analyses (Stages 2–7), not the final five-theme results. Notebook outputs cleared for privacy; aggregate outputs retained. Optional semantic models and benchmark evaluation were not completed. Do not combine these results with the final poster. Earlier private pilot records are excluded.
